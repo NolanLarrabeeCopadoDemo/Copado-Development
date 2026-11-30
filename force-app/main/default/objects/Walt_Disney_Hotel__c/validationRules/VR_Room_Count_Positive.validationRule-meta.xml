@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Room_Count_Positive</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISBLANK(Room_Count__c)), MAX(Room_Count__c, 0) = 0)</errorConditionFormula>
+    <errorDisplayField>Room_Count__c</errorDisplayField>
+    <errorMessage>Room Count must be greater than zero.</errorMessage>
+</ValidationRule>

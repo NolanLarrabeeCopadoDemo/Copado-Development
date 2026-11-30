@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resort_Location__c</fullName>
+    <label>Resort Location</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Walt Disney World</fullName>
+                <default>false</default>
+                <label>Walt Disney World</label>
+            </value>
+            <value>
+                <fullName>Disneyland Resort</fullName>
+                <default>false</default>
+                <label>Disneyland Resort</label>
+            </value>
+            <value>
+                <fullName>Disneyland Paris</fullName>
+                <default>false</default>
+                <label>Disneyland Paris</label>
+            </value>
+            <value>
+                <fullName>Tokyo Disney Resort</fullName>
+                <default>false</default>
+                <label>Tokyo Disney Resort</label>
+            </value>
+            <value>
+                <fullName>Hong Kong Disneyland</fullName>
+                <default>false</default>
+                <label>Hong Kong Disneyland</label>
+            </value>
+            <value>
+                <fullName>Shanghai Disneyland</fullName>
+                <default>false</default>
+                <label>Shanghai Disneyland</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
