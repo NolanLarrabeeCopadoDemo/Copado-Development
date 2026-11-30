@@ -1245,6 +1245,36 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Walt_Disney_Hotel__c.Opening_Date__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Walt_Disney_Hotel__c.Operational_Status__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Walt_Disney_Hotel__c.Resort_Location__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Walt_Disney_Hotel__c.Room_Count__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Walt_Disney_Hotel__c.Star_Rating__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Walt_Disney_Hotel__c.Starting_Nightly_Rate__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>Window__c.Type__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -1730,6 +1760,15 @@
         <allowEdit>true</allowEdit>
         <allowRead>true</allowRead>
         <modifyAllRecords>true</modifyAllRecords>
+        <object>Walt_Disney_Hotel__c</object>
+        <viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
+    <objectPermissions>
+        <allowCreate>true</allowCreate>
+        <allowDelete>true</allowDelete>
+        <allowEdit>true</allowEdit>
+        <allowRead>true</allowRead>
+        <modifyAllRecords>true</modifyAllRecords>
         <object>Window__c</object>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
@@ -1853,6 +1892,16 @@
     <recordTypeVisibilities>
         <default>false</default>
         <recordType>Product_Shipment__c.Specialty_Oils_Shipment</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Walt_Disney_Hotel__c.Deluxe_Resort</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>true</default>
+        <recordType>Walt_Disney_Hotel__c.Value_Resort</recordType>
         <visible>true</visible>
     </recordTypeVisibilities>
     <tabVisibilities>
