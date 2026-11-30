@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Production_Type__c</fullName>
+    <label>Production Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Feature Film</fullName>
+                <default>false</default>
+                <label>Feature Film</label>
+            </value>
+            <value>
+                <fullName>Streaming Series</fullName>
+                <default>false</default>
+                <label>Streaming Series</label>
+            </value>
+            <value>
+                <fullName>Short Film</fullName>
+                <default>false</default>
+                <label>Short Film</label>
+            </value>
+            <value>
+                <fullName>Special Presentation</fullName>
+                <default>false</default>
+                <label>Special Presentation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
