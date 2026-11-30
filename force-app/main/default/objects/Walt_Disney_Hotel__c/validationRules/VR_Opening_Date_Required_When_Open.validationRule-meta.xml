@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Opening_Date_Required_When_Open</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Operational_Status__c, &quot;Open&quot;), ISBLANK(Opening_Date__c))</errorConditionFormula>
+    <errorDisplayField>Opening_Date__c</errorDisplayField>
+    <errorMessage>Opening Date is required when Operational Status is Open.</errorMessage>
+</ValidationRule>

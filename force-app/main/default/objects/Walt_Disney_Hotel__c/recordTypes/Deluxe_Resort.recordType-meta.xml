@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Deluxe_Resort</fullName>
+    <active>true</active>
+    <description>Premium properties</description>
+    <label>Deluxe Resort</label>
+    <picklistValues>
+        <picklist>Operational_Status__c</picklist>
+        <values>
+            <fullName>Open</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planned</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporarily Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Under Renovation</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Resort_Location__c</picklist>
+        <values>
+            <fullName>Disneyland Paris</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disneyland Resort</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hong Kong Disneyland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shanghai Disneyland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tokyo Disney Resort</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Walt Disney World</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Star_Rating__c</picklist>
+        <values>
+            <fullName>3 Star</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4 Star</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5 Star</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>
