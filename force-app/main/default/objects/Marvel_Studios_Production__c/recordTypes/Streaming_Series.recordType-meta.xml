@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Streaming_Series</fullName>
+    <active>true</active>
+    <description>Streaming series and special presentations.</description>
+    <label>Streaming Series</label>
+    <picklistValues>
+        <picklist>Franchise_Phase__c</picklist>
+        <values>
+            <fullName>Phase Five</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phase Four</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phase One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phase Six</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phase Three</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phase Two</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Production_Status__c</picklist>
+        <values>
+            <fullName>Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Development</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>In Production</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Post-Production</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Released</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Production_Type__c</picklist>
+        <values>
+            <fullName>Special Presentation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Streaming Series</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+</RecordType>
