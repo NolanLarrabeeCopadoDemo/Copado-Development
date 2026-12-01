@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Content_Title_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>ISBLANK(Content_Title__c)</errorConditionFormula>
+    <errorDisplayField>Content_Title__c</errorDisplayField>
+    <errorMessage>Content Title is required.</errorMessage>
+</ValidationRule>

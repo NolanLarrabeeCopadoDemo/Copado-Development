@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Original_Content</fullName>
+    <active>true</active>
+    <description>Hulu Originals</description>
+    <label>Original Content</label>
+    <picklistValues>
+        <picklist>Content_Type__c</picklist>
+        <values>
+            <fullName>Documentary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Live Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Movie</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Series</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Subscription_Tier__c</picklist>
+        <values>
+            <fullName>Hulu No Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hulu With Ads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Live TV Add-on</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>
