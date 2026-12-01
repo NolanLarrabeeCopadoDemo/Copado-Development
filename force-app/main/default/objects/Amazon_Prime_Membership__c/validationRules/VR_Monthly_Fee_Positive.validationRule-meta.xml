@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Monthly_Fee_Positive</fullName>
+    <active>true</active>
+    <description>Monthly Fee must be greater than zero when populated.</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Monthly_Fee__c)), Monthly_Fee__c &lt;= 0)</errorConditionFormula>
+    <errorDisplayField>Monthly_Fee__c</errorDisplayField>
+    <errorMessage>Monthly Fee must be greater than zero.</errorMessage>
+</ValidationRule>

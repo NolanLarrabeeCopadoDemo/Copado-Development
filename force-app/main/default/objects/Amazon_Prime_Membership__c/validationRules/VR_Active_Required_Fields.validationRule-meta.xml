@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Active_Required_Fields</fullName>
+    <active>true</active>
+    <description>Renewal Date and Member Email are required when Membership Status is Active.</description>
+    <errorConditionFormula>AND(ISPICKVAL(Membership_Status__c, &quot;Active&quot;), OR(ISBLANK(Renewal_Date__c), ISBLANK(Member_Email__c)))</errorConditionFormula>
+    <errorMessage>Renewal Date and Member Email are required when Membership Status is Active.</errorMessage>
+</ValidationRule>
