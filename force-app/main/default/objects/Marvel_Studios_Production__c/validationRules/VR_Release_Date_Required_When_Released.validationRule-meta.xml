@@ -2,7 +2,6 @@
 <ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>VR_Release_Date_Required_When_Released</fullName>
     <active>true</active>
-    <description>Release Date is required when Production Status is Released.</description>
     <errorConditionFormula>AND(ISPICKVAL(Production_Status__c, &quot;Released&quot;), ISBLANK(Release_Date__c))</errorConditionFormula>
     <errorDisplayField>Release_Date__c</errorDisplayField>
     <errorMessage>Release Date is required when Production Status is Released.</errorMessage>

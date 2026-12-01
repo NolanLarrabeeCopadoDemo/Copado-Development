@@ -2,7 +2,6 @@
 <ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>VR_Budget_Positive</fullName>
     <active>true</active>
-    <description>Budget must be greater than zero when populated.</description>
     <errorConditionFormula>AND(NOT(ISBLANK(Budget_USD__c)), Budget_USD__c &lt;= 0)</errorConditionFormula>
     <errorDisplayField>Budget_USD__c</errorDisplayField>
     <errorMessage>Budget must be greater than zero when populated.</errorMessage>

@@ -2,7 +2,6 @@
 <ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>VR_Production_Title_Required</fullName>
     <active>true</active>
-    <description>Production Title must be populated.</description>
     <errorConditionFormula>ISBLANK(Production_Title__c)</errorConditionFormula>
     <errorDisplayField>Production_Title__c</errorDisplayField>
     <errorMessage>Production Title is required.</errorMessage>
