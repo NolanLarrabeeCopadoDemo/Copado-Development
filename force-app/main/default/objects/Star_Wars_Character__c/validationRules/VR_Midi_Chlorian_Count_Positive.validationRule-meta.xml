@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Midi_Chlorian_Count_Positive</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISBLANK(Midi_Chlorian_Count__c)), Midi_Chlorian_Count__c &lt;= 0)</errorConditionFormula>
+    <errorDisplayField>Midi_Chlorian_Count__c</errorDisplayField>
+    <errorMessage>Midi-Chlorian Count must be greater than zero.</errorMessage>
+</ValidationRule>

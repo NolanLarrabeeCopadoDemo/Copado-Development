@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Affiliation_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>ISPICKVAL(Affiliation__c, &quot;&quot;)</errorConditionFormula>
+    <errorDisplayField>Affiliation__c</errorDisplayField>
+    <errorMessage>Affiliation cannot be blank.</errorMessage>
+</ValidationRule>

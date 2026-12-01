@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dark_Side</fullName>
+    <active>true</active>
+    <description>Characters aligned with the Sith, Galactic Empire or First Order</description>
+    <label>Dark Side</label>
+    <picklistValues>
+        <picklist>Affiliation__c</picklist>
+        <values>
+            <fullName>First Order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Galactic Empire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Neutral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sith</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>
