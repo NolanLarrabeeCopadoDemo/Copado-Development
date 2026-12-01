@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Season_Count_Required_For_Series</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Content_Type__c, &quot;Series&quot;), OR(ISBLANK(Season_Count__c), Season_Count__c &lt;= 0))</errorConditionFormula>
+    <errorDisplayField>Season_Count__c</errorDisplayField>
+    <errorMessage>Season Count must be greater than zero for Series.</errorMessage>
+</ValidationRule>
