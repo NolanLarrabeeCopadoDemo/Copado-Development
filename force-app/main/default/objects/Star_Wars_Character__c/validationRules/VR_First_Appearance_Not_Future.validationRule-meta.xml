@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_First_Appearance_Not_Future</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISBLANK(First_Appearance_Date__c)), First_Appearance_Date__c &gt; TODAY())</errorConditionFormula>
+    <errorDisplayField>First_Appearance_Date__c</errorDisplayField>
+    <errorMessage>First Appearance Date cannot be later than today.</errorMessage>
+</ValidationRule>
