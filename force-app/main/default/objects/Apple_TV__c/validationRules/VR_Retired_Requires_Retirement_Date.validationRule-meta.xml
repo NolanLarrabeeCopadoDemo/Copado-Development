@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Retired_Requires_Retirement_Date</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Device_Status__c, &quot;Retired&quot;), ISBLANK(Retirement_Date__c))</errorConditionFormula>
+    <errorDisplayField>Retirement_Date__c</errorDisplayField>
+    <errorMessage>Retirement Date is required when Device Status is Retired.</errorMessage>
+</ValidationRule>

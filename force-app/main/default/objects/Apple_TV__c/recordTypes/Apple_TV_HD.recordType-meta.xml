@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Apple_TV_HD</fullName>
+    <active>true</active>
+    <description>HD-only devices</description>
+    <label>Apple TV HD</label>
+    <picklistValues>
+        <picklist>Device_Status__c</picklist>
+        <values>
+            <fullName>Active</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Storage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retired</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Storage_Capacity__c</picklist>
+        <values>
+            <fullName>128 GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>32 GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>64 GB</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>
