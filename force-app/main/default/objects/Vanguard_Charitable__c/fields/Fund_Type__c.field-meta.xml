@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fund_Type__c</fullName>
+    <label>Fund Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Donor-Advised Fund</fullName>
+                <default>false</default>
+                <label>Donor-Advised Fund</label>
+            </value>
+            <value>
+                <fullName>Charitable Gift Annuity</fullName>
+                <default>false</default>
+                <label>Charitable Gift Annuity</label>
+            </value>
+            <value>
+                <fullName>Endowment</fullName>
+                <default>false</default>
+                <label>Endowment</label>
+            </value>
+            <value>
+                <fullName>Scholarship Fund</fullName>
+                <default>false</default>
+                <label>Scholarship Fund</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

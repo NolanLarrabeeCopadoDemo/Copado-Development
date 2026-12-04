@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Grant_Recommendation</fullName>
+    <active>true</active>
+    <description>Grant recommendations and their approval lifecycle</description>
+    <label>Grant Recommendation</label>
+    <picklistValues>
+        <picklist>Fund_Type__c</picklist>
+        <values>
+            <fullName>Charitable Gift Annuity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Donor-Advised Fund</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Endowment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scholarship Fund</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Grant_Status__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Disbursed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

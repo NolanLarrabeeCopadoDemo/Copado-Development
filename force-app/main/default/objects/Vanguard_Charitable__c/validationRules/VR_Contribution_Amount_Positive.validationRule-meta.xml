@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Contribution_Amount_Positive</fullName>
+    <active>true</active>
+    <description>Contribution Amount must be greater than zero when populated.</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Contribution_Amount__c)), Contribution_Amount__c &lt;= 0)</errorConditionFormula>
+    <errorDisplayField>Contribution_Amount__c</errorDisplayField>
+    <errorMessage>Contribution Amount must be greater than zero.</errorMessage>
+</ValidationRule>
