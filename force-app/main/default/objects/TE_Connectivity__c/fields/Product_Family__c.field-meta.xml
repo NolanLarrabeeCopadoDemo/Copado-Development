@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Family__c</fullName>
+    <label>Product Family</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Connectors</fullName>
+                <default>false</default>
+                <label>Connectors</label>
+            </value>
+            <value>
+                <fullName>Sensors</fullName>
+                <default>false</default>
+                <label>Sensors</label>
+            </value>
+            <value>
+                <fullName>Relays</fullName>
+                <default>false</default>
+                <label>Relays</label>
+            </value>
+            <value>
+                <fullName>Cable Assemblies</fullName>
+                <default>false</default>
+                <label>Cable Assemblies</label>
+            </value>
+            <value>
+                <fullName>Antennas</fullName>
+                <default>false</default>
+                <label>Antennas</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
