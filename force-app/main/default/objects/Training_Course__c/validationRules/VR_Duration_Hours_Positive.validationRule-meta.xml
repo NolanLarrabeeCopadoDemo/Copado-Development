@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Duration_Hours_Positive</fullName>
+    <active>true</active>
+    <description>Blocks save when Duration Hours is populated and less than or equal to zero.</description>
+    <errorConditionFormula>AND(
+  NOT(ISBLANK(Duration_Hours__c)),
+  Duration_Hours__c &lt;= 0
+)</errorConditionFormula>
+    <errorDisplayField>Duration_Hours__c</errorDisplayField>
+    <errorMessage>Duration Hours must be greater than zero.</errorMessage>
+</ValidationRule>
