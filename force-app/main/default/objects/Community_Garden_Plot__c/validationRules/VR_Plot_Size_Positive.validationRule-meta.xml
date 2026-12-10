@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Plot_Size_Positive</fullName>
+    <active>true</active>
+    <description>Plot Size must be greater than zero when populated.</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Plot_Size_Sq_Ft__c)), Plot_Size_Sq_Ft__c &lt;= 0)</errorConditionFormula>
+    <errorDisplayField>Plot_Size_Sq_Ft__c</errorDisplayField>
+    <errorMessage>Plot Size must be greater than zero.</errorMessage>
+</ValidationRule>
