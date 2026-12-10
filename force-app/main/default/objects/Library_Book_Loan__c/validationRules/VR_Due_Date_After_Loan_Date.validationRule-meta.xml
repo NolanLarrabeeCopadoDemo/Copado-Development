@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Due_Date_After_Loan_Date</fullName>
+    <active>true</active>
+    <description>Due Date must be after Loan Date when both are populated.</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Loan_Date__c)), NOT(ISBLANK(Due_Date__c)), Due_Date__c &lt;= Loan_Date__c)</errorConditionFormula>
+    <errorDisplayField>Due_Date__c</errorDisplayField>
+    <errorMessage>Due Date must be after Loan Date.</errorMessage>
+</ValidationRule>
