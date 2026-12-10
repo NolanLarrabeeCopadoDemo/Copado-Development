@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Standard_Component</fullName>
+    <active>true</active>
+    <description>Catalog parts and components</description>
+    <label>Standard Component</label>
+    <picklistValues>
+        <picklist>Lifecycle_Status__c</picklist>
+        <values>
+            <fullName>Active</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Obsolete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Release</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Product_Family__c</picklist>
+        <values>
+            <fullName>Antennas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cable Assemblies</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Connectors</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Relays</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sensors</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Release_Date_Not_Future</fullName>
+    <active>true</active>
+    <description>Release Date must be less than or equal to today.</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Release_Date__c)), Release_Date__c &gt; TODAY())</errorConditionFormula>
+    <errorDisplayField>Release_Date__c</errorDisplayField>
+    <errorMessage>Release Date cannot be in the future.</errorMessage>
+</ValidationRule>
