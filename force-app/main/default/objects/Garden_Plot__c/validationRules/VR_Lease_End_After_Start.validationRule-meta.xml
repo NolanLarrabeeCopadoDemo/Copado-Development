@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Lease_End_After_Start</fullName>
+    <active>true</active>
+    <description>Lease end must be after lease start when both are populated</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Lease_Start_Date__c)), NOT(ISBLANK(Lease_End_Date__c)), Lease_End_Date__c &lt;= Lease_Start_Date__c)</errorConditionFormula>
+    <errorDisplayField>Lease_End_Date__c</errorDisplayField>
+    <errorMessage>Lease End Date must be after Lease Start Date.</errorMessage>
+</ValidationRule>
