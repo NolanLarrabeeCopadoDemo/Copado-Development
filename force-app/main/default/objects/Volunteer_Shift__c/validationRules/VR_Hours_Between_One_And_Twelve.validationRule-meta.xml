@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Hours_Between_One_And_Twelve</fullName>
+    <active>true</active>
+    <description>Hours must be between 1 and 12 when populated</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Hours__c)), OR(Hours__c &lt; 1, Hours__c &gt; 12))</errorConditionFormula>
+    <errorDisplayField>Hours__c</errorDisplayField>
+    <errorMessage>Hours must be between 1 and 12.</errorMessage>
+</ValidationRule>
