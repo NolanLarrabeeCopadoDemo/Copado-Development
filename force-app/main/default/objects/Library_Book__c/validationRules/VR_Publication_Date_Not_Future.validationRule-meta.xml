@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VR_Publication_Date_Not_Future</fullName>
+    <active>true</active>
+    <description>Publication date cannot be in the future</description>
+    <errorConditionFormula>Publication_Date__c &gt; TODAY()</errorConditionFormula>
+    <errorDisplayField>Publication_Date__c</errorDisplayField>
+    <errorMessage>Publication Date cannot be in the future.</errorMessage>
+</ValidationRule>
