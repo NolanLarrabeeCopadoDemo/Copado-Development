@@ -16,14 +16,20 @@
                 <label>Pass</label>
             </value>
             <value>
-                <fullName>Pass With Notes</fullName>
-                <default>false</default>
-                <label>Pass With Notes</label>
-            </value>
-            <value>
                 <fullName>Fail</fullName>
                 <default>false</default>
                 <label>Fail</label>
+            </value>
+            <value>
+                <fullName>Needs Follow Up</fullName>
+                <default>false</default>
+                <label>Needs Follow Up</label>
+            </value>
+            <value>
+                <fullName>Pass With Notes</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Pass With Notes</label>
             </value>
         </valueSetDefinition>
     </valueSet>
