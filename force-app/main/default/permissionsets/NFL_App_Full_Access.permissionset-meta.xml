@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>NFL</application>
+        <visible>true</visible>
+    </applicationVisibilities>
+    <description>Full access to the NFL app, its tabs, objects and fields</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>NFL App Full Access</label>
+    <tabSettings>
+        <tab>NFL_Game__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+    <tabSettings>
+        <tab>NFL_Player_Game_Stat__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+    <tabSettings>
+        <tab>NFL_Player__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+    <tabSettings>
+        <tab>NFL_Stat_Sync_Log__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+    <tabSettings>
+        <tab>NFL_Team_Record__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+    <tabSettings>
+        <tab>NFL_Team__c</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+</PermissionSet>
